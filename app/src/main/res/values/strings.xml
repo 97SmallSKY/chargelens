@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChargeLens</string>
+
+    <!-- Navigation -->
+    <string name="nav_monitor">实时监测</string>
+    <string name="nav_records">记录与对比</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- Battery Status -->
+    <string name="status_charging">充电中</string>
+    <string name="status_discharging">放电中</string>
+    <string name="status_full">已充满</string>
+    <string name="status_not_charging">未充电</string>
+    <string name="status_unknown">检测中</string>
+
+    <!-- Monitor Screen -->
+    <string name="monitor_title">ChargeLens</string>
+    <string name="monitor_subtitle">实时充电遥测</string>
+    <string name="monitor_power_unit">W</string>
+    <string name="monitor_current_label">实时电流</string>
+    <string name="monitor_voltage_label">电池电压</string>
+    <string name="monitor_temp_label">电池温度</string>
+    <string name="monitor_charge_counter_label">剩余电荷</string>
+    <string name="monitor_charge_counter_unavailable">系统未提供（已按容量兜底）</string>
+    <string name="monitor_current_unit_ma">%1$d mA</string>
+    <string name="monitor_current_approx_ma">≈%1$d mA</string>
+    <string name="monitor_voltage_unit_mv">%1$d mV</string>
+    <string name="monitor_temp_c_format">%1$.1f °C</string>
+    <string name="monitor_temp_f_format">%1$.1f °F</string>
+    <string name="monitor_mah_format">%1$d mAh</string>
+    <string name="monitor_eta_title">预计充满</string>
+    <string name="monitor_eta_estimated_badge">估算值</string>
+    <string name="monitor_eta_hours_mins">%1$d 小时 %2$d 分</string>
+    <string name="monitor_eta_mins_only">%1$d 分</string>
+    <string name="monitor_eta_less_than_min">不足 1 分</string>
+    <string name="monitor_eta_full">已充满</string>
+    <string name="monitor_eta_unavailable">等待稳定充电电流</string>
+    <string name="monitor_eta_not_charging">接通充电器后估算</string>
+    <string name="monitor_smoothing_average">均值平滑</string>
+    <string name="monitor_smoothing_median">中位数平滑</string>
+    <string name="monitor_smoothing_raw_approx">≈ 原始瞬时值</string>
+    <string name="monitor_power_approx_prefix">≈</string>
+    <string name="monitor_chart_title">近 10 分钟功率曲线</string>
+    <string name="monitor_chart_peak_format">峰值 %1$.1f W</string>
+    <string name="monitor_chart_empty">等待电池状态广播更新功率曲线…</string>
+    <string name="monitor_chart_axis_start">10 分钟前</string>
+    <string name="monitor_chart_axis_now">现在</string>
+    <string name="monitor_recording_banner">正在记录：%1$s</string>
+    <string name="monitor_recording_samples_format">已采 %1$d 点 · 约 %2$.2f Wh</string>
+    <string name="monitor_start_session">开始记录本次充电</string>
+    <string name="monitor_stop_session">结束本次记录</string>
+    <string name="monitor_plug_in_hint">请先连接充电器，系统检测到充电状态后即可启动记录</string>
+    <string name="monitor_notification_degraded_notice">通知权限未开启：已降级为仅应用内记录，保持应用打开即可继续采集。</string>
+    <string name="monitor_power_direction_discharge">当前为放电功耗（已取绝对值）</string>
+
+    <!-- Charger Label Dialog -->
+    <string name="dialog_label_title">为本次充电器命名</string>
+    <string name="dialog_label_notice">Android 系统无法自动识别充电器品牌与型号，请手动打标签（如“65W 原装”“旧 18W”），以便后续横向对比。</string>
+    <string name="dialog_label_input_placeholder">输入充电器标签…</string>
+    <string name="dialog_label_quick_presets">常用功率快捷标签</string>
+    <string name="dialog_label_recent_tags">历史标签一键复用</string>
+    <string name="dialog_label_error_empty">请输入或选择一个充电器标签</string>
+    <string name="dialog_confirm_start">开始记录</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="preset_charger_18w">旧 18W</string>
+    <string name="preset_charger_30w">30W PD</string>
+    <string name="preset_charger_45w">45W 快充</string>
+    <string name="preset_charger_65w">65W 原装</string>
+    <string name="preset_charger_100w">100W GaN</string>
+    <string name="preset_charger_wireless">无线充</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">充电监测服务</string>
+    <string name="notif_channel_desc">低打扰静默展示当前充电功率、预计充满时间与电池温度</string>
+    <string name="notif_title_format">ChargeLens · %1$s</string>
+    <string name="notif_line_power_current">功率 %1$.1f W · 电流 %2$s</string>
+    <string name="notif_line_eta">预计充满：%1$s（估算值）</string>
+    <string name="notif_line_temp">电池温度：%1$s</string>
+
+    <!-- Records & Compare Screen -->
+    <string name="records_title">充电记录与对比</string>
+    <string name="records_tab_sessions">全部记录</string>
+    <string name="records_tab_chargers">按充电器汇总</string>
+    <string name="records_action_compare">对比</string>
+    <string name="records_action_cancel_compare">取消对比</string>
+    <string name="records_action_export_csv">导出 CSV</string>
+    <string name="records_action_clear_all">清空全部</string>
+    <string name="records_compare_hint">请选择 2 条记录进行并排对比（已选 %1$d/2）</string>
+    <string name="records_compare_now">开始并排对比</string>
+    <string name="records_empty_title">暂无充电记录</string>
+    <string name="records_empty_desc">连接充电器并在「实时监测」页点击开始记录，即可沉淀各款充电器的真实效率与温控数据。</string>
+    <string name="records_charger_empty_title">暂无充电器聚合数据</string>
+    <string name="records_charger_empty_desc">完成至少一次充电记录后，这里会按充电器标签自动统计多次充电的平均表现。</string>
+    <string name="records_level_change_format">%1$d%% → %2$d%%</string>
+    <string name="records_duration_format">%1$s</string>
+    <string name="records_metric_avg_power">平均功率</string>
+    <string name="records_metric_peak_power">峰值功率</string>
+    <string name="records_metric_energy">充入能量</string>
+    <string name="records_metric_avg_temp">平均温度</string>
+    <string name="records_metric_max_temp">最高温度</string>
+    <string name="records_metric_duration">时长</string>
+    <string name="records_metric_level_gain">电量变化</string>
+    <string name="records_power_w_format">%1$.1f W</string>
+    <string name="records_energy_wh_format">%1$.2f Wh</string>
+    <string name="records_session_count_format">共 %1$d 次充电</string>
+    <string name="records_session_active_badge">记录中</string>
+    <string name="records_delete_single_cd">删除此条记录</string>
+    <string name="records_confirm_clear_title">清空全部记录？</string>
+    <string name="records_confirm_clear_desc">将永久删除所有已保存的充电会话及采样明细，此操作不可恢复。</string>
+    <string name="records_confirm_delete_title">删除该次记录？</string>
+    <string name="records_confirm_delete_desc">确定要删除「%1$s」的本次充电记录吗？</string>
+    <string name="records_confirm_delete">确认删除</string>
+    <string name="records_export_success">CSV 已成功导出</string>
+    <string name="records_export_failed">导出 CSV 失败：%1$s</string>
+    <string name="records_export_empty">暂无可导出的记录</string>
+    <string name="records_csv_default_filename">ChargeLens_Records_%1$s.csv</string>
+
+    <!-- Compare Sheet -->
+    <string name="compare_sheet_title">充电器并排对比</string>
+    <string name="compare_delta_label">差值（A - B）</string>
+    <string name="compare_higher_faster">A 更高</string>
+    <string name="compare_lower_cooler">A 更低温</string>
+    <string name="compare_close">关闭</string>
+    <string name="compare_slot_a">方案 A</string>
+    <string name="compare_slot_b">方案 B</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">设置</string>
+    <string name="settings_section_monitoring">监测与通知</string>
+    <string name="settings_notif_title">充电状态栏通知</string>
+    <string name="settings_notif_desc">前台静默展示功率、预计充满时间与温度（不亮屏、不响铃）</string>
+    <string name="settings_notif_permission_missing">系统通知权限未授予，点击重新请求</string>
+    <string name="settings_notif_request_btn">授予通知权限</string>
+    <string name="settings_interval_title">采样节流间隔</string>
+    <string name="settings_interval_desc">控制响应电池广播的最小采样间隔（不低于 3 秒，越长越省电）</string>
+    <string name="settings_interval_3s">3 秒</string>
+    <string name="settings_interval_5s">5 秒</string>
+    <string name="settings_interval_10s">10 秒</string>
+    <string name="settings_section_units">单位与容量校准</string>
+    <string name="settings_temp_unit_title">温度单位</string>
+    <string name="settings_temp_unit_desc">切换实时界面、历史记录与通知中的温度显示单位</string>
+    <string name="settings_temp_celsius">摄氏度 (°C)</string>
+    <string name="settings_temp_fahrenheit">华氏度 (°F)</string>
+    <string name="settings_capacity_title">电池额定容量校准</string>
+    <string name="settings_capacity_desc">当设备无法返回剩余电荷量（CHARGE_COUNTER）时，用于兜底估算充满时间</string>
+    <string name="settings_capacity_current_format">当前生效：%1$d mAh（%2$s）</string>
+    <string name="settings_capacity_source_manual">手动校准</string>
+    <string name="settings_capacity_source_system">系统检测</string>
+    <string name="settings_capacity_source_default">默认兜底</string>
+    <string name="settings_capacity_edit_btn">校准容量</string>
+    <string name="settings_capacity_reset_btn">恢复自动</string>
+    <string name="settings_capacity_dialog_title">校准电池额定容量 (mAh)</string>
+    <string name="settings_capacity_dialog_hint">例如：4500、5000（允许范围 1000–15000 mAh）</string>
+    <string name="settings_capacity_dialog_error">请输入 1000 至 15000 之间的整数</string>
+    <string name="settings_capacity_save">保存</string>
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_dark_mode_title">深色模式</string>
+    <string name="settings_dark_mode_desc">自动跟随系统深色/浅色设置</string>
+    <string name="settings_dark_mode_badge">跟随系统</string>
+    <string name="settings_section_accuracy">如何提高测量准确度</string>
+    <string name="settings_accuracy_tip_1_title">1. 息屏静置测量最准确</string>
+    <string name="settings_accuracy_tip_1_body">Android 电池电流接口报告的是流入电池的净电流。亮屏、游戏或后台下载会消耗 1–5W 整机功耗，导致读数低于充电器实际输入功率；息屏后仅后台服务静默采样，结果最接近真实入池功率。</string>
+    <string name="settings_accuracy_tip_2_title">2. 等待快充协议握手稳定</string>
+    <string name="settings_accuracy_tip_2_body">插上充电器后，PD/PPS 或私有快充协议通常需要 15–60 秒升压爬坡。建议插稳后再观察或开启完整充电会话。</string>
+    <string name="settings_accuracy_tip_3_title">3. 对比充电器请保持相近起始电量</string>
+    <string name="settings_accuracy_tip_3_body">锂电池在 10%–70% 区间功率最高，80% 之后进入恒压涓流阶段功率会大幅回落。横向对比两款充电器时，尽量从相近电量区间开始记录。</string>
+    <string name="settings_accuracy_tip_4_title">4. 关于“估算值”与“≈”标记</string>
+    <string name="settings_accuracy_tip_4_body">若某机型不支持平均电流平滑接口或窗口样本不足，界面会自动显示原始瞬时值并标注“≈”；剩余充满时间未计入末端涓流衰减，仅供趋势参考。</string>
+
+    <!-- Background Guard & Auto Recording -->
+    <string name="auto_session_default_label">自动记录 · 待命名</string>
+    <string name="monitor_guard_active_badge">后台守护中</string>
+    <string name="monitor_rename_label_btn">命名</string>
+    <string name="dialog_rename_title">修改充电器标签</string>
+    <string name="dialog_rename_confirm">保存标签</string>
+    <string name="records_rename_single_cd">修改充电器标签</string>
+    <string name="notif_standby_title">ChargeLens · 后台待机监测中</string>
+    <string name="notif_standby_line1">当前电量 %1$d%% · %2$s</string>
+    <string name="notif_standby_line2">接入充电器后将自动记录功率曲线</string>
+    <string name="notif_standby_line3">电池温度：%1$s</string>
+    <string name="settings_guard_title">后台持续守护（不漏记每次充电）</string>
+    <string name="settings_guard_desc">以极低功耗静默前台服务监听系统电池广播，插电自动开始记录、拔线自动结算保存（无轮询、无唤醒锁）</string>
+    <string name="settings_battery_opt_title">系统电池优化白名单</string>
+    <string name="settings_battery_opt_desc">为防止国产 ROM 杀后台导致漏记，建议在系统设置中将 ChargeLens 设为“不受限制”</string>
+    <string name="settings_battery_opt_btn">前往系统设置</string>
+    <string name="settings_battery_opt_unavailable">当前设备不支持直接跳转，请在系统“应用管理-耗电管理”中手动设为无限制</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_battery_ring">当前电量进度环</string>
+    <string name="cd_power_chart">近十分钟功率趋势折线图</string>
+    <string name="cd_charger_icon">充电器图标</string>
+    <string name="cd_compare_check">选择用于对比</string>
+    <string name="cd_info_icon">准确度说明</string>
+</resources>

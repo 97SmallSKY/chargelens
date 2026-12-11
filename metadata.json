@@ -1,0 +1,6 @@
+{
+  "name": "ChargeLens",
+  "description": "充电实时功率监测与多充电器性能对比分析工具，采用事件驱动零轮询架构记录电流、电压、功率与温度。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
